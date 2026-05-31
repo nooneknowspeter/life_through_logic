@@ -1,0 +1,24 @@
+project:
+  type: book
+
+book:
+  title: "logic in life"
+  author: "Jerele Peter"
+  date: today
+  chapters:
+    - index.qmd
+    - src/chapters/intro.qmd
+    - src/chapters/summary.qmd
+    - src/chapters/references.qmd
+
+bibliography: references.bib
+
+format:
+  html:
+    theme:
+      - cosmo
+      - brand
+  pdf:
+    documentclass: scrreprt
+
+
