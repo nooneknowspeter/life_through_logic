@@ -1,0 +1,2 @@
+src/scrapbook.* filter=git-crypt diff=git-crypt 
+src/scrap* filter=git-crypt diff=git-crypt 
