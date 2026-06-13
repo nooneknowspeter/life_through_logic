@@ -1,54 +1,62 @@
 {
-  description = "Flake utils demo";
+  description = "logic in life flake";
 
-	inputs = {
-		flake-utils = {
-			url = "github:numtide/flake-utils";
-		};
+  inputs = {
+    flake-utils = {
+      url = "github:numtide/flake-utils";
+    };
 
-		nixpkgs = {
-			url = "github:nixos/nixpkgs/nixpkgs-unstable";
-		};
-	};
+    nixpkgs = {
+      url = "github:nixos/nixpkgs/nixpkgs-unstable";
+    };
+  };
 
-  outputs = { self, nixpkgs, flake-utils }:
-    flake-utils.lib.eachDefaultSystem (system:
-      let pkgs = import nixpkgs {
-				inherit system;
+  outputs =
+    {
+      self,
+      nixpkgs,
+      flake-utils,
+    }:
+    flake-utils.lib.eachDefaultSystem (
+      system:
+      let
+        pkgs = import nixpkgs {
+          inherit system;
 
-				config = {
-					allowUnfree = true;
-				};
-			};in
+          config = {
+            allowUnfree = true;
+          };
+        };
+      in
       {
         devShells = {
-					default = pkgs.mkShell {
-						packages = with pkgs; [
-							pandoc
-							quarto
-							tectonic
-							uv
-							
-							treefmt
+          default = pkgs.mkShell {
+            packages = with pkgs; [
+              pandoc
+              quarto
+              tectonic
+              uv
 
-							nixfmt
-							prettier
-							taplo
-						];
+              treefmt
 
-						shellHook = ''
-							export QUARTO_PYTHON=./.venv/bin/python
+              nixfmt
+              prettier
+              taplo
+            ];
 
-							if [! -d .venv]; then
-								uv venv
-							fi
+            shellHook = ''
+              							export QUARTO_PYTHON=./.venv/bin/python
 
-							source ./.venv/bin/activate
+              							if [! -d .venv]; then
+              								uv venv
+              							fi
 
-							uv sync
-						'';
-					};
-				};
+              							source ./.venv/bin/activate
+
+              							uv sync
+              						'';
+          };
+        };
       }
     );
 }
