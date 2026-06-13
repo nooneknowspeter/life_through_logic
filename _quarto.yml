@@ -1,24 +1,25 @@
 project:
   type: book
+  output-dir: _output
 
 book:
-  title: "logic in life"
+  title: "Logic in Life"
   author: "Jerele Peter"
   date: today
   chapters:
     - index.qmd
-    - src/chapters/intro.qmd
+    - src/chapters/introduction.qmd
     - src/chapters/summary.qmd
-    - src/chapters/references.qmd
 
-bibliography: references.bib
+bibliography: src/references.bib
 
 format:
   html:
-    theme:
-      - cosmo
-      - brand
+    theme: lux
+    embed-resources: true
   pdf:
     documentclass: scrreprt
-
-
+  epub:
+    cover-image: assets/cover/cover.png
+  typst:
+    toc: true

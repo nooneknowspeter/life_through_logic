@@ -1,5 +1,8 @@
-# Preface {.unnumbered}
+# Logic in Life
 
-This is a Quarto book.
+## Preface
 
-To learn more about Quarto books visit <https://quarto.org/docs/books>.
+TODO: what does the book cover
+
+TODO: explain these are my thoughts and ideas put together from various lessons
+and material i learned along the way
