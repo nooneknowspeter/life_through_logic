@@ -1,8 +1,1 @@
-# Logic in Life
-
-## Preface
-
-TODO: what does the book cover
-
-TODO: explain these are my thoughts and ideas put together from various lessons
-and material i learned along the way
+{{< include ./README.md >}}
