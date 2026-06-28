@@ -37,6 +37,10 @@
               tectonic
               uv
 
+              cairo
+              cmake
+              pkgconf
+
               treefmt
 
               nixfmt
