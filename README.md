@@ -1,9 +1,12 @@
 # Logic in Life
 
-What is life?
-What are we?
-Why are we here?
-How did we get here?
+> What is life?
+>
+> What are we?
+>
+> Why are we here?
+>
+> How did we get here?
 
 Question after question, trying to make sense of existence.
 This book goes over the aspects of life and finding the correlation with STEM material.
