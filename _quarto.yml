@@ -1,6 +1,8 @@
 project:
   type: book
   output-dir: _output
+  preview:
+    port: 4000
 
 book:
   title: "Logic in Life"
@@ -8,8 +10,9 @@ book:
   date: today
   chapters:
     - index.qmd
-    - src/chapters/introduction.qmd
-    - src/chapters/summary.qmd
+    - src/chapters/00_introduction.qmd
+    - src/chapters/01_equilibrium.qmd
+    - src/chapters/n_summary.qmd
 
 bibliography: src/references.bib
 
