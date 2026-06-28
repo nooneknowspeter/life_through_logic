@@ -1,0 +1,117 @@
+# Equilibrium: Finding The True Balance
+
+TODO: euclid's style
+go over definitions
+present axioms
+present why
+
+## Creative-Technical Range
+
+TODO: creative - technical scale (in order to be creative you have to be technical ...)
+
+TODO: prove by negation; what if the opposite was not true
+
+Humans are creative creatures.
+
+The current world went through so many iterations.
+
+However, we have a limit.
+
+We need to learn in order to do.
+
+We need to do in order to improve.
+
+TODO: give scenario on cg and audio work
+TODO: being able to translate my thoughts easily by becoming more technical; understanding fundamentals, lexicon, ...
+TODO: the more i understood something and break away from "simple" blocks, i was able to "freestyle" and iterate
+
+## Simplicity-Complexity Range
+
+> "An idiot admires complexity,
+> a genius admires simplicity,
+> a physicist tries to make it simple,
+> for an idiot anything the more complicated it is the more he will admire it,
+> if you make something so clusterfucked he can't understand it
+> he's gonna think you're a god cause you made it so complicated nobody can understand it.
+> That's how they write journals in Academics,
+> they try to make it so complicated people think you're a genius."
+>
+> Terry A. Davis
+> |
+> RIP
+
+Aren't we will all the same?
+
+To achieve a level of simplicity, the complexity must be done/studied.
+
+I like to thing of it this way:
+
+In order to achieve simplicity/complete a simple task, 
+the complexity needs to be done/researched
+and in order to achieve complexity/complete a complex task;
+connect nodes of knowledge, the simple building blocks are applied one by one
+or the complex problem is solved in chunks; breaking down the problem.
+
+This also applies to the "efficiency" of a problem,
+a simple task can lead to a more complex task if not done right;
+if there is a leak; a simple method to get it done would be to patch that leak but eventually that patch may not hold well,
+maybe that patch could become a better patch if it fails;
+learn from mistakes or had the previous knowledge of making a good patch (being in the other side of the complexity range),
+to get the leak completely removed,
+you have to go to the source which could vary based on the complexity of the entire source.
+The more knowledge/exposure the problem solver has;
+being in the complexity spectrum/range they will be able to solve that simple problem more efficiently
+
+Imagine that spectrum/range is the handle of a simple ball valve,
+to turn the handle more efficiently you apply the force on the outer edges of 
+that handle which would increase the torque and allow that ball valve handle to turn easily.
+
+Back to the simplicity-complexity spectrum,
+say if that person who is more complex is applying a force downwards to the right side of that range,
+it won't be enough to turn the valve handle,
+the opposing force would be the task,
+if the task is super simple;
+opposing force to the far edge,
+the valve will turn better,
+but what if that task is closer to the fulcrum,
+then turning that valve would be hard even though the same force is being applied either side,
+the torque needed to turn the valve is not the same since torque is equal to the force applied at a specific length.
+Either can be done; change the distance of the task's force (increase the distance between the task and the fulcrum,
+break that task down to simpler chunks) or increase the distance between the person and the fulcrum (increase knowledge,
+move further down the complexity spectrum),
+both can be applied for efficiency, or either.
+
+With a plane wooden seesaw,
+being able to change the pivot/fulcrum,
+if two entities sat on either end of that seesaw;
+they are the same weight and the fulcrum is exactly in the center of the wooden plank,
+it will be balanced; equilibrium has been achieved.
+
+If one of the entities are heavier than the other,
+the side that the lighter entity is on would have to be 
+longer by shifting the fulcrum towards the heavier entity to achieve balance, the same weight;
+weight is a force where gravitational acceleration is applied to the entity's mass.
+
+$$
+F = m \times a
+$$
+
+Increasing the length would apply more torque on the lighter entity's 
+side allowing it to match the opposing entities total force in order for the seesaw to be balanced
+
+
+The oxford thesaurus states that simple is a synonym for easy but not in direct relation.
+Something that is easy, takes minimal effort or reduced amount of work to get something done.
+Simple on the other hand is how little of that thing that needs to be done.
+This is where a simple thing can seem complex to some people who were never exposed or
+are unfamiliar with that simple thing.
+
+TODO: difficulity is how much effort is required to get something done
+simplicity is how many things are there that require a certain amount of energy
+
+TODO: abstraction is can be a gift and a curse
+
+TODO: an abstraction can act as a facade or outter container/layer that allows
+complexity to be reduced by focusing on specific channels/sockets
+
+TODO: summary
