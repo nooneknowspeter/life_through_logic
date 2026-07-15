@@ -10,7 +10,8 @@
 
 Question after question, trying to make sense of existence.
 This book goes over the aspects of life and finding the correlation with STEM material.
-What have I seen that makes sense from the material that I have learned and applied as an engineer.
+What have I seen that makes sense from the material that I have learned and applied
+in my day to day.
 
 ## License
 
