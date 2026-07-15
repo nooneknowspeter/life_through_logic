@@ -15,7 +15,7 @@ I thought I was a machine, I could grind more than 12 hours per day.
 It got to a point I did 24, then 36, then 48, then ..., almost lost myself.
 I did it for myself but I did it for a person in particular,
 I wanted to prove something, that I was worthy, 
-but in the end they used me.
+but in the end they used me and it was all for nothing.
 
 Health is like compound interest,
 losing sleep this week won't mean anything much when you are younger.
@@ -46,6 +46,7 @@ Don't take anything for granted but also enjoy the scenery around.
 Work hard but also play hard, don't just work hard.
 There may be a finish line but it's not static,
 so is it really a finish line if it keeps on moving?
+Enjoy the process, enjoy the journey.
 
 TODO: diagram
 
@@ -57,7 +58,7 @@ when using the device normally, the performance would be worse
 and the capacity would be less.
 The opposite is said when charging a device,
 when the temperature is high, the chemical
-process of storing those ions become worse.
+process of storing those ions become less efficient.
 
 > "Well, how does that correlate with rest?"
 
@@ -82,3 +83,9 @@ You need to recharge yourself.
 You are not lazy for resting.
 However, you do have to keep your promise
 and accomplish what **you** set for yourself.
+
+This is where enjoying the process comes into play.
+We all hate working a job but we sometimes have to.
+Trading in our energy; ideas and expertise for money,
+to help someone else achieve their dreams and desires.
+That is "Capitalism 101".
