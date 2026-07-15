@@ -1,4 +1,4 @@
-# Intelligence
+# Logic: The hidden meaning of intelligence
 
 We often mark "intelligent" as the synonym for "smart";
 a direct replacement.
@@ -26,6 +26,11 @@ TODO: spectrum diagram
 Given the intelligence quota spectrum of said humans,
 certain people fall on different sections of the spectrum.
 
+As much as we think power is/revolves around certain things,
+the true power:
+
+$$Power (P) = Knowledge (K) \implies Knowledge (K)$$
+
 We are all the same, 
 a shark will think about food,
 a homeless person will think about food
@@ -48,4 +53,13 @@ The axiom:
 is vague.
 
 $$perfect \cong \inf$$
+
+TODO: man vs machine
+dark ages in full circle
+
+TODO: picture of a battle
+
+It was never just the raw mechanical power
+of man but the strategy to apply such power
+in different.
 
