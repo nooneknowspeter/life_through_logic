@@ -1,20 +1,20 @@
 meta:
-  name: nooneknows
-  link: soon
+    name: nooneknows
+    link: soon
 
 color:
-  background: "#000000"
-  foreground: "#ffffff"
-  primary: "#aa0000"
-  secondary: "#41433a"
-  tertiary: "#520000"
+    background: black
+    foreground: white
+    primary: "#aa0000"
+    secondary: "#41433a"
+    tertiary: "#520000"
 
 typography:
-  fonts:
-    - family: Fira Sans
-      source: google
-    - family: Fira Code
-      source: google
-  base: Fira Sans
-  headings: Fira Sans
-  monospace: Fira Code
+    fonts:
+        - family: Fira Sans
+          source: google
+        - family: Fira Code
+          source: google
+    base: Fira Sans
+    headings: Fira Sans
+    monospace: Fira Code

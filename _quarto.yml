@@ -1,29 +1,29 @@
 project:
-  type: book
-  output-dir: _output
-  preview:
-    host: 0.0.0.0
-    port: 4000
+    type: book
+    output-dir: _output
+    preview:
+        host: 0.0.0.0
+        port: 4000
 
 book:
-  title: "Logic in Life"
-  author: "Jerele Peter"
-  date: today
-  chapters:
-    - index.qmd
-    - src/chapters/00_introduction.qmd
-    - src/chapters/01_equilibrium.qmd
-    - src/chapters/n_summary.qmd
+    title: "Logic in Life"
+    author: "Jerele Peter"
+    date: today
+    chapters:
+        - index.qmd
+        - src/chapters/00_introduction.qmd
+        - src/chapters/01_equilibrium.qmd
+        - src/chapters/n_summary.qmd
 
 bibliography: src/references.bib
 
 format:
-  html:
-    theme: lux
-    embed-resources: true
-  pdf:
-    documentclass: scrreprt
-  epub:
-    cover-image: assets/cover/cover.png
-  typst:
-    toc: true
+    html:
+        theme: lux
+        embed-resources: true
+    pdf:
+        documentclass: scrreprt
+    epub:
+        cover-image: assets/cover/cover.png
+    typst:
+        toc: true
