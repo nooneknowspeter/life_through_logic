@@ -2,6 +2,7 @@ project:
   type: book
   output-dir: _output
   preview:
+    host: 0.0.0.0
     port: 4000
 
 book:
