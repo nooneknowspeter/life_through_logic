@@ -7,19 +7,19 @@ present why
 
 ## Creative-Technical Range
 
-TODO: creative - technical scale (in order to be creative you have to be technical ...)
-
-TODO: prove by negation; what if the opposite was not true
-
 Humans are creative creatures.
+The world around us went through so many iterations,
+so many improvements that add convenience.
 
-The current world went through so many iterations.
+In order to be technical, you have to be creative and
+in order to be creative, you have to be technical.
 
-However, we have a limit.
+We need to learn in order to do,
+we need to do in order to improve.
 
-We need to learn in order to do.
-
-We need to do in order to improve.
+The more I understood a technical topic,
+I was able to freestyle and iterate over it.
+I was able to translate the ideas in my mind and bring them to life.
 
 TODO: give scenario on cg and audio work
 TODO: being able to translate my thoughts easily by becoming more technical; understanding fundamentals, lexicon, ...
