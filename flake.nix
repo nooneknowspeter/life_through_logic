@@ -1,5 +1,5 @@
 {
-  description = "logic in life flake";
+  description = "Life Through Logic";
 
   inputs = {
     flake-utils = {

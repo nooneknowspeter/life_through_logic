@@ -6,24 +6,23 @@ project:
         port: 4000
 
 book:
-    title: "Logic in Life"
+    title: "Life Through Logic"
     author: "Jerele Peter"
     date: today
     chapters:
         - index.qmd
         - src/chapters/00_introduction.qmd
         - src/chapters/01_equilibrium.qmd
+        - src/chapters/n-1_intelligence.qmd
         - src/chapters/n_summary.qmd
+        - src/chapter/n+1_appendix.qmd
 
 bibliography: src/references.bib
 
 format:
     html:
-        theme: lux
         embed-resources: true
     pdf:
         documentclass: scrreprt
     epub:
         cover-image: assets/cover/cover.png
-    typst:
-        toc: true
