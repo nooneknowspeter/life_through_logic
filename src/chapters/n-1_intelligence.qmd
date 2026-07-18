@@ -1,0 +1,218 @@
+# Intelligence: The hidden meaning of logic
+
+We often mark "intelligent" as the synonym for "smart";
+a direct replacement.
+Although they are similar since they are correlated with logic,
+they are different.
+
+"Smart" is the mental capacity of an intelligent entity;
+how much information can an entity hold/store (capacity),
+whereas "intelligent" is mental fortitude;
+how the entity optimally gains and apply information (throughput)
+within certain contexts (adapts).
+
+TODO: venn diagram
+natrual intelligence
+
+The natural intelligence, the flora and fauna;
+trees, birds, insects, humans.
+Although the aforementioned may not seem to
+be "intelligent" to the average human,
+we all classify them as "intelligence".
+
+TODO: spectrum diagram showing iq
+
+Given the intelligence quotient spectrum of said humans,
+certain people fall on different sections of the spectrum.
+An average working adult understands hunger and will
+either pay for a meal or cook.
+A bed ridden patient with a severe brain injury,
+without other implications in the scenario,
+may have forgotten such in their life but they understand hunger.
+They both understand hunger. 
+A hungry baby cries because they do not understand hunger
+and they do not know how to nourish themselves.
+With growth, that child understands hunger and how to either
+suppress it through nourishment. That child will soon understand
+the consequences of not treating that hunger properly.
+
+TODO: diagram showing tree near an oasis in an open desert
+
+A tree adapts itself to grow in bizarre patterns in order to
+acquire it's nutrients efficiently based on it's current environment.
+In an open desert, a tree would be able to grow straight
+without having to bend it's trunk or branches for sunlight.
+However, water is a problem, the tree needs to maneuver 
+it's roots in order to find a suitable supply of water;
+an oasis or areas in the soil that are most moist.
+The tree adapts to it's current environment to
+suppress it's hunger by getting the necessary
+nutrients to grow, as such is not done, in time, it will die.
+
+TODO: venn diagram showing artificial intelligence
+
+Artificial intelligence has been there for decades.
+Although, the first report of artificial intelligence is 1956;
+computing human reasoning, 
+the true form of artificial intelligence was created through logic gates.
+The ability to program, such devices providing the "smartness" and
+"intelligence" capabilities.
+
+A simple form of a traffic light, created using logic gates,
+only has a simple task of switching between lights at a specific time.
+There are no contributing factors for the machine to deduce which
+lights turn on, it does it in a round robin fashion.
+This is a simple form of artificial intelligence;
+the management of transportation is similar to a human using a two faced sign.
+However, the human has additional capabilities in
+order to derive the "appropriate" time and which side of the sign
+to use. These capabilities can be added by using additional sensors
+and logic going from a round robin algorithm to allowing a set
+number of vehicles to pass from either side at a certain time and so on.
+
+$$
+\begin{bmatrix}
+0 & 1 & 0 & 1 & 0 & 1 & 0 & 1 & 0 \\
+0 & 1 & 0 & 1 & 0 & 1 & 0 & 1 & 0 \\
+0 & 1 & 0 & 1 & 0 & 1 & 0 & 1 & 0 \\
+0 & 1 & 0 & 1 & 0 & 1 & 0 & 1 & 0 \\
+0 & 1 & 0 & 1 & 0 & 1 & 0 & 1 & 0 \\
+0 & 1 & 0 & 1 & 0 & 1 & 0 & 1 & 0 \\
+0 & 1 & 0 & 1 & 0 & 1 & 0 & 1 & 0 \\
+0 & 1 & 0 & 1 & 0 & 1 & 0 & 1 & 0 \\
+0 & 1 & 0 & 1 & 0 & 1 & 0 & 1 & 0 \\
+0 & 1 & 0 & 1 & 0 & 1 & 0 & 1 & 0 \\
+0 & 1 & 0 & 1 & 0 & 1 & 0 & 1 & 0 \\
+0 & 1 & 0 & 1 & 0 & 1 & 0 & 1 & 0
+\end{bmatrix}
+$$
+
+Many things have been and can be simulated using high performance scientific
+computing, including plant growth.
+This determined computing logic is artificial intelligence itself.
+Surrounding us is giant matrix to be able to derive possibilities, to get answers.
+There is still a lot that is unsolved.
+
+A group of children who never tied their shoes are being taught the simple shoelace knot
+and how to "apply" it; tie their shoes using this specific knot.
+To level out the playing field, all children have the same level of experience
+and qualities; same intelligence and mental capacity.
+Eventually, all the children understad how to tie their shoes.
+They know nothing else but to use this specific knot for this specific context;
+tie their shoes using a simple shoelace knot.
+Let's say this group of children is a bit more random,
+some children may understand the knot and it's application quicker than others.
+The curiosity of some may be able to derive and apply this knot in different contexts;
+tying this the rope on a stick using this knot or other applications.
+These same children will soon learn new knots and their applications.
+
+TODO: show base code of chess game
+
+TODO: diagram showing chess board with pieces
+
+A player vs machine chess game, using an entity component system;
+each piece on the chess board is known and the board is assembled using
+the underlying data oriented structure.
+To keep this game simple, our first implementation;
+following the simple rules of the game,
+the player would get white every single round
+and the machine would play the same pieces
+in same position after each round.
+The probability that the player will win would be high
+since the machine's moves are predictable.
+
+To make the machine's moves less predictable,
+the implementation will now allow randomness.
+The machine will play a random piece and place it at a random
+square on the chess board after the player's turn.
+Also, the player and machine will randomly swap sides after each round.
+This will decrease the player's win rate as the number of permutations grow.
+
+TODO: math formula based on number of possible plays based off architecture clock
+$$
+a := 2^64
+squares (8 x 8) = 68
+pawns(p) := 8
+knights(k) := 2
+\implies a * s = 3.69 \times 10^19 \approx
+$$
+
+The implementation can also be improved, by using algorithms
+to detect the player's actions, 
+which side are they; black or white,
+which piece did they last play and where,
+and compare that play to the current chess board state;
+nearest neighbors and previous rounds and permutations;
+back propagation and probability based on what the
+player might do next.
+
+That is learning for a machine (machine learning),
+humans are no different since the integrated reasoning is based on mankind's.
+Both classes of set intelligence were given specific rules and guidelines
+to a specific context to get a task done; defeat a player in chess and tie shoes.
+These entities can get smarter through rationale and reasoning of previous scenarios
+The software is the soul and the hardware is the body.
+
+TODO: diagram comparing the human body to a vehicle
+
+A human body can be thought of in the way of a machine.
+In contrast to a vehicle, 
+our heart is the engine
+
+TODO: show systems triangle
+
+The muscular and skeleton systems (enclosure) are mechanical,
+the cardiovascular nervous systems (hardware) are electrical,
+the soul and our individual identities (logic) are software.
+
+If a human brain is unstable, the person is no longer themselves. 
+The same applies to a machine. 
+It is the part of the system that dictates identity and behavior.
+Programming is universal.
+
+## True Power
+
+As much as we think power is/revolves around certain things,
+the true power:
+
+$$Power (P) = Knowledge (K) \implies Knowledge (K)$$
+
+We are all the same, 
+a shark will think about food,
+a homeless person will think about food
+a businessman will think about food.
+
+We all need to eat.
+
+
+> “The capacity to learn is a gift; 
+> the ability to learn is a skill;
+> the willingness to learn is a choice” 
+>
+> Brian Herbert
+
+Say there are a few people in a ring,
+all with different backgrounds, ethics and so on,
+had to kill to win; only using their hands, 
+giving the implication that
+if there is no one last standing before the timer runs out, 
+everyone dies.
+
+The axiom:
+
+> "Practice makes perfect"
+
+is vague.
+
+$$perfect \cong \inf$$
+
+TODO: man vs machine
+dark ages in full circle
+
+TODO: picture of a battle
+
+It was never just the raw mechanical power
+of man but the strategy to apply such power
+in different.
+
+TODO: mankind's end goal
