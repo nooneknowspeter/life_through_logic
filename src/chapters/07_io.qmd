@@ -1,0 +1,5 @@
+IO: Communication and Feedback
+
+TODO: what is expected will be received, good value in, bad value out
+
+TODO: focus on the process, not the outcome

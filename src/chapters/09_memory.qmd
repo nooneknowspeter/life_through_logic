@@ -1,0 +1,5 @@
+# Memory: Fragmentation of Reality
+
+TODO: compare cache and main memory to humans
+
+TODO: cache misses

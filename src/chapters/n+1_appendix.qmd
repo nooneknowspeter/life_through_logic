@@ -2,8 +2,15 @@
 
 ## Recommendations
 
+### [Competition is for Losers](https://www.youtube.com/watch?v=5_0dVHMpJlo&list=PL5q_lef6zVkaTY_cT1k7qFNF2TidHCe-1&index=5&pp=iAQB)
+
+Mr. Thiel's talk on strategy, shaping decisions for the endgame.
+
 ### Euclid's Geometry
 TODO:
 
-### No More Mr. Nice Guy
+### No More Mr. Nice Guy | Robert A. Glover
+TODO:
+
+### Debugging | David J Agans
 TODO:
