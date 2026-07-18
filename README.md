@@ -1,4 +1,4 @@
-# Life Through Logic
+## Preface
 
 > What is life?
 >
