@@ -46,6 +46,32 @@ either:
 A perfect pathway to one cannot be a perfect pathway to many, unless
 the many can derive and improve that pathway to suit them in achieving that dream.
 
+Mass is how much an entity resists an applied force.
+When this inertia is larger, it requires more force and more energy (technical ability) 
+in order to move that entity.
+
+$$
+\mathbf{p} = momentum \implies \mathbf{p} = m \dot \mathbf{v}
+$$
+
+The momentum is how much effort is needed in order to stop a moving entity, 
+it is directly proportional to mass.
+
+TODO: diagram comparing a giant to a small round boulder
+
+An idea can be that entity,
+when it's mass is high (creativity); a good idea, a lot of effort is needed
+in order to move this entity. With a high momentum, 
+the less likely that idea stays an idea and evolves into something else
+while applying such input force (technical ability); "keep the ball rolling".
+Thus, with a cheaper idea, the less effort it is to get it moving
+but the more likely for it to stop with it's reduced momentum;
+reduced resistance, easier to stop.
+
+Ideas that change mankind are massive but need a lot of effort to get it into fruition.
+Understanding the world and it's systems, the details; "understanding what's under the hood",
+increases technical ability. 
+
 ### Simplicity-Complexity Range
 
 > "An idiot admires complexity,
@@ -126,5 +152,3 @@ The difficulty is also tied to the axiom of the ball valve handle; the farther t
 forces are apart from each other, their distance being equal from the fulcrum to the force,
 the easier the task or milestone is and thus turning that valve handle a lot easier.
 Same force; effort, increasing the spread reduces the difficulty.
-
-TODO: summary
