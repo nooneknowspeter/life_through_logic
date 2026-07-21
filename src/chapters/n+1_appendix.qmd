@@ -5,12 +5,25 @@
 ### [Competition is for Losers](https://www.youtube.com/watch?v=5_0dVHMpJlo&list=PL5q_lef6zVkaTY_cT1k7qFNF2TidHCe-1&index=5&pp=iAQB)
 
 Mr. Thiel's talk on strategy, shaping decisions for the endgame.
+Not too many people look into the endgame and shape the current play
+in order to get closer to the endgame while some do not make good current plays
+or none at all because of the distraction from viewing the endgame and losing focus.
+Aiming for a smooth linear long term trajectory over a staggered trajectory.
 
 ### Euclid's Geometry
 TODO:
 
 ### No More Mr. Nice Guy | Robert A. Glover
-TODO:
+
+Dr. Glover's book goes over the importance of self.
+Selfishness is not always bad because the best friend
+could be yourself while standing around enemies and the
+biggest enemy could be yourself while still standing around enemies.
+Desires are to be internally found and not externally printed
+by projected morals, beliefs and bad experiences.
 
 ### Debugging | David J Agans
-TODO:
+
+Goes over simple but overlooked steps
+and procedures of how to debug well; technical systems and
+transforming that view on how it can be used in daily life.
