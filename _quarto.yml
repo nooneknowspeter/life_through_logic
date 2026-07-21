@@ -13,7 +13,7 @@ book:
     chapters:
         - index.qmd
         - ./src/chapters/00_introduction.qmd
-        - ./src/chapters/01_equilibrium.qmd
+        - ./src/chapters/01_forces.qmd
         - ./src/chapters/n-1_intelligence.qmd
         - ./src/chapters/n_summary.qmd
         - ./src/chapters/n+1_appendix.qmd

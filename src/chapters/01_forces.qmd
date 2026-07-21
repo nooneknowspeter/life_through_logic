@@ -1,31 +1,52 @@
-# Equilibrium: Finding The True Balance
+# Forces
 
-TODO: euclid's style
-go over definitions
-present axioms
-present why
+## Equilibrium: Finding The True Balance
 
-## Creative-Technical Range
+### Creative-Technical Range
 
 Humans are creative creatures.
 The world around us went through so many iterations,
 so many improvements that add convenience.
+These useful inventions were spawned and crafted out of curiosity.
+Those ideas came from boredom or selfishness; the urge to improve something
+that worked better for the individual, where others join the cause and original philosophy.
+Utilitarianism, capitalism and external forces distrusts creativity,
+without creativity there is no innovation and without innovation there is no future.
 
 In order to be technical, you have to be creative and
 in order to be creative, you have to be technical.
 
-We need to learn in order to do,
-we need to do in order to improve.
+TODO: diagram showing radar graph of knowledge
 
-The more I understood a technical topic,
-I was able to freestyle and iterate over it.
-I was able to translate the ideas in my mind and bring them to life.
+The area of knowledge an entity has in different fields;
+a polymath, the knowledge in one domain can be applied to different
+domains (creativity), which can improve or solve issues (technical).
 
-TODO: give scenario on cg and audio work
-TODO: being able to translate my thoughts easily by becoming more technical; understanding fundamentals, lexicon, ...
-TODO: the more i understood something and break away from "simple" blocks, i was able to "freestyle" and iterate
+TODO: diagram of a pyramid
 
-## Simplicity-Complexity Range
+Every human has ideas and dreams (creativity), without the plan (technical);
+goals, milestones, then those dreams and ideas would be stagnant and mean nothing.
+The dream; axiom/theory needs to be proved (technical) by breaking it down
+and viewing the steps and procedures, each step maybe viewed as either a 
+dilapidated step (lacks technical) or a solid step (required technical),
+since the technical knowledge is directly proportional to creativity,
+a solid and symmetrical pyramid can be built.
+Those dilapidated steps can be dangerous; skipping to improve the technical aspects,
+the pathway to the dream can crumble depending on the position of those steps.
+Another aspect that gets overlooked are the rise of those steps,
+a perfect pathway to some can be dead end in the beginning to others;
+either:
+- Increase technical knowledge to decrease the rise of the steps; 
+  increasing the number of steps. Exert a lot of energy in the beginning
+  and reap the benefits later.
+- Reduce the height of the pyramid; adjust the dream, reduce expectations.
+- Climb each step; a lot of energy needed for each climb,
+  can rest after. May increase burnout; stuck at a specific level,
+  fall down to the ground (needs to recover; downtime).
+A perfect pathway to one cannot be a perfect pathway to many, unless
+the many can derive and improve that pathway to suit them in achieving that dream.
+
+### Simplicity-Complexity Range
 
 > "An idiot admires complexity,
 > a genius admires simplicity,
@@ -40,27 +61,24 @@ TODO: the more i understood something and break away from "simple" blocks, i was
 > |
 > RIP
 
-Aren't we will all the same?
-
-To achieve a level of simplicity, the complexity must be done/studied.
-
-I like to thing of it this way:
-
 In order to achieve simplicity/complete a simple task, 
-the complexity needs to be done/researched
+the complexity needs to be done/researched/experienced
 and in order to achieve complexity/complete a complex task;
 connect nodes of knowledge, the simple building blocks are applied one by one
 or the complex problem is solved in chunks; breaking down the problem.
 
 This also applies to the "efficiency" of a problem,
-a simple task can lead to a more complex task if not done right;
-if there is a leak; a simple method to get it done would be to patch that leak but eventually that patch may not hold well,
-maybe that patch could become a better patch if it fails;
-learn from mistakes or had the previous knowledge of making a good patch (being in the other side of the complexity range),
+a simple task can lead to a more complex task if not done right.
+If there is a leak; a simple method to get it done, would be to patch that leak but eventually that patch may not hold well,
+maybe that patch could become a better patch after failure.
+That would correlate with learning from mistakes 
+or using previous knowledge of making a good patch (being in the other side of the complexity range),
 to get the leak completely removed,
 you have to go to the source which could vary based on the complexity of the entire source.
 The more knowledge/exposure the problem solver has;
 being in the complexity spectrum/range they will be able to solve that simple problem more efficiently
+
+TODO: diagram showing ball valve handle
 
 Imagine that spectrum/range is the handle of a simple ball valve,
 to turn the handle more efficiently you apply the force on the outer edges of 
@@ -99,19 +117,14 @@ $$
 Increasing the length would apply more torque on the lighter entity's 
 side allowing it to match the opposing entities total force in order for the seesaw to be balanced
 
-
 The oxford thesaurus states that simple is a synonym for easy but not in direct relation.
 Something that is easy, takes minimal effort or reduced amount of work to get something done.
 Simple on the other hand is how little of that thing that needs to be done.
 This is where a simple thing can seem complex to some people who were never exposed or
-are unfamiliar with that simple thing.
-
-TODO: difficulity is how much effort is required to get something done
-simplicity is how many things are there that require a certain amount of energy
-
-TODO: abstraction is can be a gift and a curse
-
-TODO: an abstraction can act as a facade or outter container/layer that allows
-complexity to be reduced by focusing on specific channels/sockets
+are unfamiliar with that simple thing or aspects of it.
+The difficulty is also tied to the axiom of the ball valve handle; the farther those
+forces are apart from each other, their distance being equal from the fulcrum to the force,
+the easier the task or milestone is and thus turning that valve handle a lot easier.
+Same force; effort, increasing the spread reduces the difficulty.
 
 TODO: summary
