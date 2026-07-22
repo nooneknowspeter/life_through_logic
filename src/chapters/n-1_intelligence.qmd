@@ -11,6 +11,19 @@ whereas "intelligent" is mental fortitude;
 how the entity optimally gains and apply information (throughput)
 within certain contexts (adapts).
 
+A hard drive can store terabytes of data,
+it is "smart" in the sense that it holds information,
+but it cannot reason about what it stores.
+A processor takes that data and transforms it
+into something useful; it applies logic to context.
+The hard drive is smart, the processor is intelligent.
+
+A person who memorizes every answer in a textbook
+is smart. A person who has never seen a problem before
+but can deduce the answer from first principles is intelligent.
+One stores, the other reasons.
+One holds, the other applies.
+
 TODO: venn diagram
 natrual intelligence
 
@@ -19,32 +32,38 @@ trees, birds, insects, humans.
 Although the aforementioned may not seem to
 be "intelligent" to the average human,
 we all classify them as "intelligence".
+What ties them together is not complexity
+but the ability to respond to **necessity**.
 
-TODO: spectrum diagram showing iq
+A newborn baby cries when hungry. It does not understand hunger,
+it does not know how to feed itself. The cry is the only tool available;
+a raw signal that something is wrong. With time, the baby learns that feeding
+relieves the discomfort. It learns to reach, to grab, to eat. 
+Eventually it understands the consequences of not eating.
 
-Given the intelligence quotient spectrum of said humans,
-certain people fall on different sections of the spectrum.
-An average working adult understands hunger and will
-either pay for a meal or cook.
-A bed ridden patient with a severe brain injury,
-without other implications in the scenario,
-may have forgotten such in their life but they understand hunger.
-They both understand hunger. 
-A hungry baby cries because they do not understand hunger
-and they do not know how to nourish themselves.
-With growth, that child understands hunger and how to either
-suppress it through nourishment. That child will soon understand
-the consequences of not treating that hunger properly.
+This is a feedback loop:
+
+$$
+signal \implies action \implies result \implies understanding
+$$
+
+Every form of intelligence runs this loop, the difference is how fast and how well.
 
 TODO: diagram showing tree near an oasis in an open desert
 
-A tree adapts itself to grow in bizarre patterns in order to
+A tree runs the same loop, but slower.
+It adapts itself to grow in bizarre patterns in order to
 acquire it's nutrients efficiently based on it's current environment.
 In an open desert, a tree would be able to grow straight
 without having to bend it's trunk or branches for sunlight.
 However, water is a problem, the tree needs to maneuver 
 it's roots in order to find a suitable supply of water;
 an oasis or areas in the soil that are most moist.
+The tree must solve an optimization problem with no brain:
+send its roots in the right direction, find the oasis, find the moist soil.
+It does this through growth itself; the roots that find water survive and thicken,
+the roots that don't wither and die. This is brute-force intelligence;
+encoded in biology, executed over seasons.
 The tree adapts to it's current environment to
 suppress it's hunger by getting the necessary
 nutrients to grow, as such is not done, in time, it will die.
@@ -69,6 +88,27 @@ order to derive the "appropriate" time and which side of the sign
 to use. These capabilities can be added by using additional sensors
 and logic going from a round robin algorithm to allowing a set
 number of vehicles to pass from either side at a certain time and so on.
+
+This is the spectrum of artificial intelligence,
+each level adding more throughput and adaptation:
+
+- Level zero: a timer. It switches lights on a schedule. No input, pure output.
+This is not intelligent; it is a clock with colored bulbs.
+
+- Level one: a sensor. A loop detects whether a car is waiting and changes
+the light accordingly. Now there is input and output; the machine responds
+to its environment.
+
+- Level two: context. The machine considers how many cars are waiting on each side,
+how long they have waited, the time of day. It makes decisions based on multiple
+variables, not just one.
+
+- Level three: prediction. The machine remembers past patterns; rush hour on
+Monday mornings, quiet Sunday evenings. It anticipates demand before it arrives.
+This is machine learning; the feedback loop.
+
+Each level is the same loop the baby runs, the same loop the tree runs,
+just faster and with more data.
 
 $$
 \begin{bmatrix}
@@ -102,9 +142,15 @@ They know nothing else but to use this specific knot for this specific context;
 tie their shoes using a simple shoelace knot.
 Let's say this group of children is a bit more random,
 some children may understand the knot and it's application quicker than others.
-The curiosity of some may be able to derive and apply this knot in different contexts;
-tying this the rope on a stick using this knot or other applications.
+The curiosity of some may be able to derive and apply this knot in different contexts.
 These same children will soon learn new knots and their applications.
+The children who "apply" the knot to different contexts; tying a rope on a stick,
+securing a bundle, are demonstrating the difference between memorization and understanding.
+They are not just smart; they are intelligent. 
+They took a rule and applied it beyond the context in which it was taught. 
+This is generalization;
+the ability to transfer knowledge from one domain to another.
+It is the peak of intelligence, natural or artificial.
 
 TODO: show base code of chess game
 
@@ -150,14 +196,24 @@ That is learning for a machine (machine learning),
 humans are no different since the integrated reasoning is based on mankind's.
 Both classes of set intelligence were given specific rules and guidelines
 to a specific context to get a task done; defeat a player in chess and tie shoes.
-These entities can get smarter through rationale and reasoning of previous scenarios
+These entities can get smarter through rationale and reasoning of previous scenarios.
+The chess engine began as a rule-follower; deterministic, predictable, beaten easily.
+Then it became random; unpredictable but still blind. 
+Now it watches, remembers, and predicts.
+It has moved from smart to intelligent; from storing moves to reasoning about them.
 The software is the soul and the hardware is the body.
 
 TODO: diagram comparing the human body to a vehicle
 
 A human body can be thought of in the way of a machine.
-In contrast to a vehicle, 
-our heart is the engine
+In contrast to a vehicle, our digestive system is the fuel system;
+stomach the fuel tank with fuel pump, intestines are the fuel lines and injectors,
+those nutrients are "injected" into our bloodstream,
+respiratory system is the air system; nose: air box, trachea: air inlet tubes/charge pipes,
+lungs: intake manifold, dumps oxygen into bloodstream,
+the skeleton system is the chassis, 
+the muscular system and cardiovascular system are the drive train,
+the nervous system would be the wiring harness and modules.
 
 TODO: show systems triangle
 
@@ -175,7 +231,10 @@ Programming is universal.
 As much as we think power is/revolves around certain things,
 the true power:
 
-$$Power (P) = Knowledge (K) \implies Knowledge (K)$$
+$$
+Knowledge (K) = Power(P)
+\implies Knowledge (K)
+$$
 
 We are all the same, 
 a shark will think about food,
@@ -184,10 +243,9 @@ a businessman will think about food.
 
 We all need to eat.
 
-
-> “The capacity to learn is a gift; 
+> "The capacity to learn is a gift; 
 > the ability to learn is a skill;
-> the willingness to learn is a choice” 
+> the willingness to learn is a choice" 
 >
 > Brian Herbert
 
@@ -198,21 +256,133 @@ giving the implication that
 if there is no one last standing before the timer runs out, 
 everyone dies.
 
+The strongest person in that ring
+does not necessarily win.
+The one who has fought before,
+who has learned from previous encounters,
+who adapts to each opponent's style
+as the fight unfolds,
+that is the one who survives.
+Raw force is smart.
+Applied force, in context, is intelligent.
+
+In an apocalypse, the same applies.
+A mercenary can kill;
+they were trained to perform this specific task.
+A scientist has the leverage to kill multiple people
+simultaneously;
+their knowledge is applied differently.
+Same lethality, different context, different throughput.
+The mercenary's intelligence is tactical and immediate.
+The scientist's intelligence is systemic and scaled.
+Both are running the feedback loop,
+the difference is the domain and the magnitude.
+
 The axiom:
 
 > "Practice makes perfect"
 
 is vague.
 
-$$perfect \cong \inf$$
+$$
+perfect \cong \infty
+$$
+
+Practice does not make perfect.
+Practice makes permanent.
+The quality of the practice determines
+the quality of the outcome.
+A person who practices the wrong technique
+becomes perfectly wrong.
+A person who practices with intention,
+with feedback, with adaptation,
+moves closer to mastery with each iteration.
+
+It never ends. Perfection is the horizon;
+
+$$
+\lim_{Intelligence \to Perfection} \cong \lim_{Intelligence \to \infty}
+$$
+
+you approach it but never arrive.
+
+Consider two people using artificial intelligence to create visual effects.
+One is an actual artist; the other knows nothing of the craft.
+Both input prompts, both receive output.
+When the result is satisfactory, both are equal.
+But when things go south;
+the output is wrong, the tools fail, the context shifts,
+the artist can deduce, direct, and execute.
+They understand the principles underneath;
+color, composition, motion, intent.
+They can take over when the machine cannot.
+The other is stuck.
+They used the tool as a crutch, not as a lever.
+The artist is intelligent.
+The other is only smart.
 
 TODO: man vs machine
 dark ages in full circle
 
+The hurdle to acquiring that knowledge is not trivial.
+Time, money, willpower; the barriers are real.
+With sufficiently injected time and money,
+willpower and reason is the strongest.
+When there is a will, there is a way.
+Ambition and reason for more knowledge is what people lack.
+More knowledge is ascension above mankind.
+Without a certain signal, there will be no action.
+In a life and death scenario, knowledge is sifting
+for that signal through the noise.
+
+Intelligence will become a commodity,
+the critical thinking and zeal to pursue knowledge is decreasing.
+Most people's intelligence will reduce, such topics and such will
+be a black box.
+The machines we use will be black boxes where such information
+to learn about them are available but such would not care,
+the internet has an abundance of public information.
+Some people understand these black boxes
+and can use them in different ways, even to wipe out mankind.
+
 TODO: picture of a battle
 
+We already face the threat.
+Psyops, internet manipulation, information hazards;
+little knowledge is dangerous;
+a sheep surrounded by a pack of wolves.
+Too much knowledge is also dangerous; a wolf among a flock of sheep.
+Knowledge can be dangerous in the aspect where
+it can break us if not handled properly.
+With sufficiently injected time and money,
+the human body is evolving beyond itself.
+From pacemakers to prosthetics,
+we will not just co-exist with machines,
+**we become the machines**.
+The target becomes the human nervous system itself.
+Once the brain is linked directly to a network,
+the attack surface shifts, the knowledge to attack vs defend.
+
 It was never just the raw mechanical power
-of man but the strategy to apply such power
-in different.
+of man but the strategy to apply such power in different contexts.
+The sword is nothing without the hand that wields it.
+The hand is nothing without the mind that directs it.
+The mind is nothing without the knowledge that feeds it.
+
+$$
+Knowledge (K) \implies Mind (M) \implies Action (A) \implies Result (R)
+$$
+
+Intelligence is the entire chain working as one.
+It is the hidden meaning of logic;
+not just the rules, but the application of rules
+to the chaos of life.
 
 TODO: mankind's end goal
+
+The end goal of mankind is to ascend beyond human,
+besides co-existing with machines, we become the machines.
+The challenging aspect is transferring the soul the same
+with transferring data from one persistent storage;
+hard disk drive to another. We have not solved persistence,
+integrity, or what "self" even means in that context.
