@@ -7,10 +7,13 @@
 Mr. Thiel's talk on strategy, shaping decisions for the endgame.
 Not too many people look into the endgame and shape the current play
 in order to get closer to the endgame while some do not make good current plays
-or none at all because of the distraction from viewing the endgame and losing focus.
-Aiming for a smooth linear long term trajectory over a staggered trajectory.
+or none at all because of the distraction from viewing the endgame, losing focus
+or are simply cowards.
+Aiming for a smooth linear long term trajectory over a staggered trajectory
+will always lead to a better endgame, however, it is easier said than done.
 
 ### Euclid's Geometry
+
 TODO:
 
 ### No More Mr. Nice Guy | Robert A. Glover
@@ -27,3 +30,7 @@ by projected morals, beliefs and bad experiences.
 Goes over simple but overlooked steps
 and procedures of how to debug well; technical systems and
 transforming that view on how it can be used in daily life.
+
+### Hagakure
+
+TODO: 
