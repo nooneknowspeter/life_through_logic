@@ -1,4 +1,10 @@
-# Intelligence: The hidden meaning of logic
+# IO: Throuhput and Feedback
+
+TODO: what is expected will be received, good value in, bad value out
+
+TODO: focus on the process, not the outcome
+
+## Intelligence: The hidden meaning of logic
 
 We often mark "intelligent" as the synonym for "smart";
 a direct replacement.
@@ -24,7 +30,7 @@ but can deduce the answer from first principles is intelligent.
 One stores, the other reasons.
 One holds, the other applies.
 
-## Natural Intelligence
+### Natural Intelligence
 
 TODO: venn diagram
 natrual intelligence
@@ -70,7 +76,7 @@ The tree adapts to it's current environment to
 suppress it's hunger by getting the necessary
 nutrients to grow, as such is not done, in time, it will die.
 
-## Artificial Intelligence
+### Artificial Intelligence
 
 TODO: venn diagram showing artificial intelligence
 
@@ -114,7 +120,7 @@ This is machine learning; the feedback loop.
 Each level is the same loop the baby runs, the same loop the tree runs,
 just faster and with more data.
 
-## The Matrix
+### The Matrix
 
 $$
 \begin{bmatrix}
@@ -232,7 +238,7 @@ The same applies to a machine.
 It is the part of the system that dictates identity and behavior.
 Programming is universal.
 
-## True Power
+### True Power
 
 As much as we think power is/revolves around certain things,
 the true power:
