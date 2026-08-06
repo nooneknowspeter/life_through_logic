@@ -55,7 +55,7 @@ When this inertia is larger, it requires more force and more energy (technical a
 in order to move that entity.
 
 $$
-\mathbf{p} = momentum \implies \mathbf{p} = m \dot \mathbf{v}
+Momentum (\mathbf{p}) = Mass (m) \cdot Velocity (\mathbf{v})
 $$
 
 The momentum is how much effort is needed in order to stop a moving entity, 
@@ -141,7 +141,7 @@ longer by shifting the fulcrum towards the heavier entity to achieve balance, th
 weight is a force where gravitational acceleration is applied to the entity's mass.
 
 $$
-F = m \times a
+Force (F) = Mass (m) \times Acceleration (\mathbf{a})
 $$
 
 Increasing the length would apply more torque on the lighter entity's 
