@@ -1,56 +1,6 @@
-# Energy
+# Energy: Conservation is necessary
 
-## Rest
-
-When a device's battery is low, it needs to be charged, right?
-This is the same with the human body.
-
-> "No sh*t Einstein"
-
-However, some people don't see it this way including cooperate slave masters, 
-"hustle culture" bros and myself.
-
-I treated myself horribly during my teenage years.
-I thought I was a machine, I could grind more than 12 hours per day.
-It got to a point I did 24, then 36, then 48, then ..., almost lost myself.
-I did it for myself but I did it for a person in particular,
-I wanted to prove something, that I was worthy, 
-but in the end they used me and it was all for nothing.
-
-Health is like compound interest,
-losing sleep this week won't mean anything much when you are younger.
-However, as time goes on, the effects would be a lot more severe.
-
-> "Take risks"
-
-Oh, my younger self and a lot of "hustle culture" bros would say,
-but, is it really worth losing your health over?
-
-> "You may die soon, it could be tomorrow!"
-
-This was one of the reasons why I pushed my self so hard.
-I wanted to accomplish and achieve goals beyond mankind.
-I wanted to die a legend, pass on something meaningful.
-I treated life like tomorrow could be my last day,
-this week could be my last week, 
-and eventually this year could be my last year.
-Although I am still not in the position that I want to be in,
-I keep getting closer.
-This mindset does not allow me to celebrate or enjoy my previous wins
-and I see them as an obligation.
-
-Sometimes we just have to relax.
-I'm alive aren't I?
-
-Don't take anything for granted but also enjoy the scenery around.
-Work hard but also play hard, don't just work hard.
-There may be a finish line but it's not static,
-so is it really a finish line if it keeps on moving?
-Enjoy the process, enjoy the journey.
-
-TODO: diagram
-
-A device with a lithium ion battery, performs optimally in regulated temperatures,
+A device with a lithium ion battery, performs optimally in regulated temperatures.
 If you put the device in a freezer for a bit (drop the temperature),
 and use it, the battery would work a lot harder during discharging due to the
 increase in resistance (temperature co-efficient);
@@ -60,32 +10,14 @@ The opposite is said when charging a device,
 when the temperature is high, the chemical
 process of storing those ions become less efficient.
 
-> "Well, how does that correlate with rest?"
+The device can't even restore it's energy optimally after extreme use.
+This is the same with the human body.
 
-The device can't event restore it's energy optimally
-after extreme use.
-Would you want to burn yourself out or get
-and injury that prevents you from resting?
+Health is similar to compound interest,
+sacrificing such health; losing sleep this week won't mean anything much,
+however, as time goes on, the effects would be a lot more severe.
 
-I've been there.
-I've burnt myself out so badly that I felt tired while awake,
-couldn't even get my work done efficiently.
-However, as soon as I went to go to bed,
-**SNAP**
-that tiredness just disappeared.
-My mind was constantly working.
-So many thoughts came rushing in.
-I did create some good things from this,
-but I ponder, was this all worth it?
+Rest; conserving energy is as efficient
+as using it; to get more power, more energy needs to be used
+but to get more energy, there needs to be a recharge.
 
-It is okay to rest.
-You need to recharge yourself.
-You are not lazy for resting.
-However, you do have to keep your promise
-and accomplish what **you** set for yourself.
-
-This is where enjoying the process comes into play.
-We all hate working a job but we sometimes have to.
-Trading in our energy; ideas and expertise for money,
-to help someone else achieve their dreams and desires.
-That is "Capitalism 101".
