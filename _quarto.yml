@@ -14,7 +14,11 @@ book:
         - index.qmd
         - ./src/chapters/00_introduction.qmd
         - ./src/chapters/01_forces.qmd
-        - ./src/chapters/n-1_intelligence.qmd
+        - ./src/chapters/02_energy.qmd
+        - ./src/chapters/03_capacity.qmd
+        - ./src/chapters/04_value.qmd
+        - ./src/chapters/06_bias.qmd
+        - ./src/chapters/n-1_io.qmd
         - ./src/chapters/n_summary.qmd
         - ./src/chapters/n+1_appendix.qmd
 
