@@ -40,7 +40,8 @@ but understanding the subject and being able to apply it in another domain.
 However, if I were to go back to something simpler,
 I was unable to do it as efficiently as I did before.
 It could be something I was familiar with on a daily basis
-or something that took a while to master.
+or something that took a while to master or something that I found
+inefficient to reuse.
 It felt like I dropped the vase after holding onto it for so long.
 
 > "How?"
