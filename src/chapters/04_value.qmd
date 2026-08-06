@@ -1,10 +1,22 @@
-# Value
+# Value: Unanimous is not always optimal
+
+When an entity or something is valuable, it is how much that such
+entity or thing can benefit other parties.
+Benefit is subjective to each and every entity,
+a bone is more valuable to a dog than a sheep,
+where as grass is more valuable to a sheep than a pegion,
+where worms are more valuable to a pigeon than a fish.
+However, such perception of value is shared among entities,
+a fish and pigeon would still consume the worm whether
+one the combined perception of value is not balanced;
+the pegion would value the worms a lot more.
 
 TODO: talk is cheap
 
 ## Time: The Most Valuable Commodity
 
-Time is one or the most valuable asset that every human has.
+Time is one or the most valuable assets that every human has.
 Through this perspective, most are rich but don't know how to spend
 or use this asset wisely, while some are unfortunate to be poor and
 having little of it.
+
