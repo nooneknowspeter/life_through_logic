@@ -81,9 +81,11 @@ nutrients to grow, as such is not done, in time, it will die.
 TODO: venn diagram showing artificial intelligence
 
 Artificial intelligence has been there for decades.
-Although, the first report of artificial intelligence is 1956;
+Although, the first report of artificial intelligence is 1956
+[@wikipedia:history_of_artificial_intelligence];
 computing human reasoning, 
-the true form of artificial intelligence was created through logic gates.
+the true form of artificial intelligence was created through logic gates
+[@wikipedia:logic_gates].
 The ability to program, such devices providing the "smartness" and
 "intelligence" capabilities.
 
@@ -264,7 +266,7 @@ based on how blood is shed in different ways.
 > the ability to learn is a skill;
 > the willingness to learn is a choice" 
 >
-> Brian Herbert
+> Brian Herbert [@bherbert]
 
 Say there are a few people in a ring,
 all with different backgrounds, ethics and so on,
@@ -365,7 +367,8 @@ Knowledge (K) = \frac{Work (W)} {Money (M)}
 Knowledge (K) = \frac{Energy (E)} {Money (M)}
 $$
 
-Intelligence will become a commodity, or it perhaps was always a commodity.
+Intelligence will become a commodity, or it perhaps was always a commodity
+[@wikipedia:industrial_revolution].
 Meritocracy has become mediocrity, the leaders were experts
 and pushed boundaries which lead to innovation.
 Mediocre kills.
@@ -401,7 +404,7 @@ Too much knowledge is also dangerous; a wolf among a flock of sheep.
 > "The most dangerous criminal may be the man gifted with reason, 
 > but with no morals."
 >
-> - King, Martin Luther, Jr. 
+> - King, Martin Luther, Jr. [@kinginstitute:the_purpose_of_education]
 
 Knowledge can be dangerous in the aspect where
 it can break us if not handled properly.
