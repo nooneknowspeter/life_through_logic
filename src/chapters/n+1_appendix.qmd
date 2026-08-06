@@ -2,7 +2,7 @@
 
 ## Recommendations
 
-### [Competition is for Losers](https://www.youtube.com/watch?v=5_0dVHMpJlo&list=PL5q_lef6zVkaTY_cT1k7qFNF2TidHCe-1&index=5&pp=iAQB)
+### Competition is for Losers[@pthiel:competition_is_for_losers]
 
 Mr. Thiel's talk on strategy, shaping decisions for the endgame.
 Not too many people look into the endgame and shape the current play
@@ -12,11 +12,11 @@ or are simply cowards.
 Aiming for a smooth linear long term trajectory over a staggered trajectory
 will always lead to a better endgame, however, it is easier said than done.
 
-### Euclid's Geometry
+### Euclid's Geometry[@euclid:elements]
 
 TODO:
 
-### No More Mr. Nice Guy | Robert A. Glover
+### No More Mr. Nice Guy[@rglover:no_more_mr_nice_guy]
 
 Dr. Glover's book goes over the importance of self.
 Selfishness is not always bad because the best friend
@@ -25,12 +25,17 @@ biggest enemy could be yourself while still standing around enemies.
 Desires are to be internally found and not externally printed
 by projected morals, beliefs and bad experiences.
 
-### Debugging | David J Agans
+### Debugging[@dagans:debugging]
 
 Goes over simple but overlooked steps
 and procedures of how to debug well; technical systems and
 transforming that view on how it can be used in daily life.
 
-### Hagakure
+### Hagakure[@ytsunetomo:hagakure]
 
 TODO: 
+
+## References
+
+::: {#refs}
+:::
