@@ -1,1 +1,35 @@
 # Capacity
+
+## Memory: Fragmentation of Reality
+
+TODO: compare cache and main memory to humans
+
+TODO: cache misses
+
+3 cache misses:
+
+- Compulsory miss: The retrieval of data from other bigger pools of memory; main memory
+  and persistent storage when such data is unavailable in cache memory.
+
+- Capacity miss: The inadequate capacity to store such data in the cache;
+  flush/remove/replace such blocks of data in cache for what needs to be stored.
+  
+- Conflict miss: The wrong/incorrect/invalid data obtained from
+  a reference block of data in cache which does not match the current data or data shape
+  in the current register, either the block of data has shifted and the reference
+  was not updated or the block of data got overridden.
+
+Such is also applicable to entities. The brain is equivalent to a microprocessor;
+caches and registers, not a micro controller/ system on chip (SoC),
+which houses the microprocessor, memory and gpio (periphrals).
+Memories are equivalent to such data in main memory; RAM.
+They are temporary.
+
+Learning is not just a powerful skill,
+but a means of exploration, experimenting, searching,
+linking, it's finding the relationships of the things in this universe.
+As much knowledge we can consume and apply; throughput,
+there is such where we have to store it and to be able to
+recall on such knowledge at a particular time and place.
+
+
