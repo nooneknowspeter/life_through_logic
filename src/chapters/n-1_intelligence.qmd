@@ -24,6 +24,8 @@ but can deduce the answer from first principles is intelligent.
 One stores, the other reasons.
 One holds, the other applies.
 
+## Natural Intelligence
+
 TODO: venn diagram
 natrual intelligence
 
@@ -68,6 +70,8 @@ The tree adapts to it's current environment to
 suppress it's hunger by getting the necessary
 nutrients to grow, as such is not done, in time, it will die.
 
+## Artificial Intelligence
+
 TODO: venn diagram showing artificial intelligence
 
 Artificial intelligence has been there for decades.
@@ -109,6 +113,8 @@ This is machine learning; the feedback loop.
 
 Each level is the same loop the baby runs, the same loop the tree runs,
 just faster and with more data.
+
+## The Matrix
 
 $$
 \begin{bmatrix}
@@ -233,15 +239,20 @@ the true power:
 
 $$
 Knowledge (K) = Power(P)
-\implies Knowledge (K)
+\implies 
+Knowledge (K) = \frac{Work (W)} {Time (T)}
+\lor
+Knowledge (K) = \frac{Energy (E)} {Time (T)}
 $$
 
 We are all the same, 
 a shark will think about food,
 a homeless person will think about food
 a businessman will think about food.
-
-We all need to eat.
+We all need to eat, if we don't, we will die.
+Such environment made for battle without
+rules will always be a creative display
+based on how blood is shed in different ways.
 
 > "The capacity to learn is a gift; 
 > the ability to learn is a skill;
@@ -265,6 +276,10 @@ as the fight unfolds,
 that is the one who survives.
 Raw force is smart.
 Applied force, in context, is intelligent.
+However, the one with the greatest reason
+and willpower will always go above and beyond,
+no matter how much they know, they will try
+to know as much as possible in order to survive.
 
 In an apocalypse, the same applies.
 A mercenary can kill;
@@ -272,11 +287,12 @@ they were trained to perform this specific task.
 A scientist has the leverage to kill multiple people
 simultaneously;
 their knowledge is applied differently.
-Same lethality, different context, different throughput.
+Same lethal outcome, different context, different throughput.
 The mercenary's intelligence is tactical and immediate.
 The scientist's intelligence is systemic and scaled.
 Both are running the feedback loop,
-the difference is the domain and the magnitude.
+the difference is the domain and the magnitude
+but also reason and willpower.
 
 The axiom:
 
@@ -335,23 +351,52 @@ Without a certain signal, there will be no action.
 In a life and death scenario, knowledge is sifting
 for that signal through the noise.
 
-Intelligence will become a commodity,
-the critical thinking and zeal to pursue knowledge is decreasing.
-Most people's intelligence will reduce, such topics and such will
-be a black box.
+$$
+Money (M) = Time (T)
+\implies
+Knowledge (K) = \frac{Work (W)} {Money (M)}
+\lor
+Knowledge (K) = \frac{Energy (E)} {Money (M)}
+$$
+
+Intelligence will become a commodity, or it perhaps was always a commodity.
+Meritocracy has become mediocrity, the leaders were experts
+and pushed boundaries which lead to innovation.
+Mediocre kills.
+The critical thinking and zeal to pursue knowledge is decreasing.
+Most people's intelligence will reduce, such topics will be a black box; magic.
 The machines we use will be black boxes where such information
 to learn about them are available but such would not care,
-the internet has an abundance of public information.
+the internet has an abundance of public information
+like a predator toying with their prey.
 Some people understand these black boxes
 and can use them in different ways, even to wipe out mankind.
+
+$$
+Energy (E) \cong WillPower
+\implies
+Knowledge
+\propto
+WillPower
+\land
+Knowledge
+\propto
+Work
+$$
 
 TODO: picture of a battle
 
 We already face the threat.
-Psyops, internet manipulation, information hazards;
+Psyops, internet manipulation, information hazards,
 little knowledge is dangerous;
 a sheep surrounded by a pack of wolves.
 Too much knowledge is also dangerous; a wolf among a flock of sheep.
+
+> "The most dangerous criminal may be the man gifted with reason, 
+> but with no morals."
+>
+> - King, Martin Luther, Jr. 
+
 Knowledge can be dangerous in the aspect where
 it can break us if not handled properly.
 With sufficiently injected time and money,
@@ -368,6 +413,7 @@ of man but the strategy to apply such power in different contexts.
 The sword is nothing without the hand that wields it.
 The hand is nothing without the mind that directs it.
 The mind is nothing without the knowledge that feeds it.
+However, reason and willpower will always contribute.
 
 $$
 Knowledge (K) \implies Mind (M) \implies Action (A) \implies Result (R)
@@ -377,6 +423,8 @@ Intelligence is the entire chain working as one.
 It is the hidden meaning of logic;
 not just the rules, but the application of rules
 to the chaos of life.
+Courage is needed to get results from such knowledge;
+a persistent drive not being used.
 
 TODO: mankind's end goal
 
