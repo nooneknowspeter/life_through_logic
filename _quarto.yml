@@ -30,4 +30,4 @@ format:
     pdf:
         documentclass: scrreprt
     epub:
-        cover-image: assets/cover/cover.png
+        cover-image: ./assets/covers/cover.png
