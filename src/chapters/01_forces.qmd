@@ -39,7 +39,8 @@ either:
 
 - Increase technical knowledge to decrease the rise of the steps; 
   increasing the number of steps. Exert a lot of energy in the beginning
-  and reap the benefits later.
+  and reap the benefits later. One must be careful, where the rise can 
+  infinitesimally small; the edge becomes a slope.
   
 - Reduce the height of the pyramid; adjust the dream, reduce expectations.
   
@@ -99,7 +100,8 @@ or the complex problem is solved in chunks; breaking down the problem.
 
 This also applies to the "efficiency" of a problem,
 a simple task can lead to a more complex task if not done right.
-If there is a leak; a simple method to get it done, would be to patch that leak but eventually that patch may not hold well,
+If there is a leak; a simple method to get it done, 
+would be to patch that leak but eventually that patch may not hold well,
 maybe that patch could become a better patch after failure.
 That would correlate with learning from mistakes 
 or using previous knowledge of making a good patch (being in the other side of the complexity range),
