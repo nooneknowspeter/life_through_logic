@@ -11,7 +11,3 @@ TODO: inequality triangle; tradeoffs
 TODO: perceived value
 TODO: money, it's a tool, not the true value
 
-TODO: mental capacity and fortitude based on local scope and global scope;
-someone can be good at something at a certain time,
-someone else may not but can become better when the scenario
-happens again based on previous actions and thoughts.

@@ -6,6 +6,8 @@ TODO: focus on the process, not the outcome
 
 ## Errors: Imperfection adds to the art
 
+TODO: explain exceptions
+
 Mistakes are to be embraced, as they are not errors to be discarded
 or disregarded but minimized, they contibute to the story.
 Subtle mistakes are imperfections which give character.
@@ -34,6 +36,17 @@ but for the process. As there are not such
 negative implications on one's health, hardship
 should be endured to it's fullest, the process
 is everything.
+
+When an entity thinks of or on the verge of death, 
+creativity and technical thinking are increased due to survival. 
+Such fear brings out the inner monster, 
+where the beyond must be achieved to stay alive, 
+but courage is still a bandwidth factor to apply such, 
+rushing thoughts with a cold standstill body will do nothing; do or die.
+Intelligence quota is dynamic, it is directly proportional to death,
+death can be thought of as new life of an entity, where the semantics
+shift and new entity either borrows or take that life,
+either reborn or rebirth.
 
 ## Intelligence: The hidden meaning of logic
 
@@ -464,6 +477,19 @@ to the chaos of life.
 Courage is needed to get results from such knowledge;
 a persistent drive not being used.
 
+Intelligence is not a competition but a way of expressing an entity’s “thoughts”/knowledge,
+but it is not one way as it’s bidirectional,
+such input should be perceived and compared through backtracking with other aspects of knowledge.
+
+All entities are binded by an instruction set where all share the same instructions and should be deterministically executed. 
+As the body is hardware, the mind is soft core and software. 
+All are soft cores where instruction sets can be manipulated and logic is reiterated; 
+a new instruction set architecture. Such can be iterated down the the lower level; 
+fully transformed where on the high level; bytecode, opcode, 
+high level asts are temporary/immediate representation of the current moment. 
+Emotions are to be a bi-product rather than a driving factor.
+The mind is the first tool in reach of all, everything is a tool including other entities.
+
 TODO: mankind's end goal
 
 The end goal of mankind is to ascend beyond human,
@@ -472,3 +498,4 @@ The challenging aspect is transferring the soul the same
 with transferring data from one persistent storage;
 hard disk drive to another. We have not solved persistence,
 integrity, or what "self" even means in that context.
+The architecture of the soul is being reversed engineered.

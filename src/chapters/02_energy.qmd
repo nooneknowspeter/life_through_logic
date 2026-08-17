@@ -21,3 +21,4 @@ Rest; conserving energy is as efficient
 as using it; to get more power, more energy needs to be used
 but to get more energy, there needs to be a recharge.
 
+Every entity is lazy and hardworking.
