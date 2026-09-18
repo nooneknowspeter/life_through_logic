@@ -75,7 +75,8 @@ reduced resistance, easier to stop.
 
 Ideas that change mankind are massive but need a lot of effort to get it into fruition.
 Understanding the world and it's systems, the details; "understanding what's under the hood",
-increases technical ability. 
+increases technical ability. Being curious makes it easier, more like fun than an obligation.
+Create as a child and edit as a scientist.
 
 ### Simplicity-Complexity Range
 
@@ -108,7 +109,7 @@ or using previous knowledge of making a good patch (being in the other side of t
 to get the leak completely removed,
 you have to go to the source which could vary based on the complexity of the entire source.
 The more knowledge/exposure the problem solver has;
-being in the complexity spectrum/range they will be able to solve that simple problem more efficiently
+being in the complex side of the spectrum/range they will be able to solve that simple problem more efficiently
 
 TODO: diagram showing ball valve handle
 
