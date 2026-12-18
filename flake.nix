@@ -27,38 +27,52 @@
             allowUnfree = true;
           };
         };
+
+        dev_pkgs = with pkgs; [
+          git
+          opencode
+          uv
+        ];
+
+        doc_pkgs = with pkgs; [
+          pandoc
+          quarto
+          tectonic
+        ];
+
+        fmt_pkgs = with pkgs; [
+          treefmt
+
+          nixfmt
+          prettier
+          taplo
+        ];
       in
       {
         devShells = {
           default = pkgs.mkShell {
-            packages = with pkgs; [
-              pandoc
-              quarto
-              tectonic
-              uv
-
-              cairo
-              cmake
-              pkgconf
-
-              treefmt
-
-              nixfmt
-              prettier
-              taplo
-            ];
+            packages =
+              with pkgs;
+              [
+                cairo
+                cmake
+                pkgconf
+              ]
+              ++ dev_pkgs
+              ++ doc_pkgs
+              ++ fmt_pkgs;
 
             shellHook = ''
-              							export QUARTO_PYTHON=./.venv/bin/python
+              export QUARTO_PYTHON=./.venv/bin/python
 
-              							if [! -d .venv]; then
-              								uv venv
-              							fi
+              if [! -d .venv]; then
+                  uv venv
+              fi
 
-              							source ./.venv/bin/activate
+              source ./.venv/bin/activate
 
-              							uv sync
-              						'';
+              uv sync
+            '';
           };
         };
       }
