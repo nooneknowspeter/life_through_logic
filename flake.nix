@@ -50,6 +50,11 @@
       in
       {
         devShells = {
+          # Minimal shell used by CI to render the site for GitHub Pages.
+          docs = pkgs.mkShell {
+            packages = doc_pkgs;
+          };
+
           default = pkgs.mkShell {
             packages =
               with pkgs;
