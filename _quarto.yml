@@ -26,14 +26,22 @@ book:
         tools:
             - icon: github
               href: https://github.com/nooneknowspeter/life_through_logic
-    image: ./assets/covers/cover.png
 
 bibliography: src/references.bib
 
 format:
     html:
         embed-resources: true
+        cover-image: ./assets/covers/cover.png
     pdf:
         documentclass: scrreprt
+        mainfont: "Fira Code"
+        sansfont: "Fira Code"
+        monofont: "Fira Code"
+        include-in-header:
+            - file: _includes/pdf-titlepages.tex
+        colorlinks: true
+        linkcolor: "black"
+        urlcolor: "black"
     epub:
         cover-image: ./assets/covers/cover.png

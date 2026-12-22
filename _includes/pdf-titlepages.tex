@@ -1,0 +1,28 @@
+% Front matter pages for the PDF edition.
+% Replace the default \maketitle so the cover appears only on the very first
+% page, followed by a blank page, then the title/author/date page.
+\makeatletter
+\renewcommand{\maketitle}{%
+  \thispagestyle{empty}%
+  \noindent
+  \begin{minipage}[c][\textheight][c]{\textwidth}%
+    \centering
+    \includegraphics[width=\textwidth,height=\textheight,keepaspectratio]{assets/covers/cover.png}%
+  \end{minipage}%
+  \clearpage
+  \thispagestyle{empty}%
+  \null
+  \clearpage
+  \thispagestyle{empty}%
+  \noindent
+  \begin{minipage}[c][\textheight][c]{\textwidth}%
+    \centering
+    {\Huge\bfseries \@title \par}%
+    \vspace{2em}%
+    {\Large \@author \par}%
+    \vspace{1em}%
+    {\large \@date \par}%
+  \end{minipage}%
+  \clearpage
+}
+\makeatother
